@@ -112,11 +112,6 @@ def show_result(col, r):
 
 
 st.title("Company Policy Assistant")
-st.write(
-    "Ask a question about company policy. Three methods answer it side by side, "
-    "each showing its answer, the policy it relied on, response time, token use and "
-    "whether the answer is backed by the policy database."
-)
 
 tab_ask, tab_compare = st.tabs(["Ask a question", "Comparison"])
 
@@ -133,10 +128,6 @@ with tab_ask:
         st.markdown(f"**Question:** {md(q)}")
         for col, r in zip(st.columns(3), results):
             show_result(col, r)
-    st.caption(
-        "Support check: an answer counts as unsupported if it cites no policy that exists in the database, "
-        "or if it contains a number (days, amounts, limits) that appears neither in the policy it cites nor in the question."
-    )
 
 with tab_compare:
     comparison = ROOT / "comparison.md"
