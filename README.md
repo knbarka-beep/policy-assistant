@@ -8,6 +8,7 @@ and an LLM with a vector index (only the three closest policies in the prompt).
 A Slack bot uses the vector-index method.
 
 Live site: https://policy-assistant-knut.streamlit.app/
+If the app shows a sleep screen, click "Yes, get this app back up" and wait about a minute.
 Repository: https://github.com/knbarka-beep/policy-assistant
 
 ## Files
