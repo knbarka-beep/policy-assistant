@@ -22,7 +22,7 @@ INDEX_FILE = ROOT / "data" / "policy_index.json"
 SECRETS_FILE = ROOT / ".streamlit" / "secrets.toml"
 
 # Same fallback list as the P-card app. If one model is overloaded (503) or closed (404), the next is tried.
-GEN_MODELS = ["gemini-3.1-flash-lite-preview", "gemini-flash-latest", "gemini-3.5-flash-lite"]
+GEN_MODELS = ["gemini-3.5-flash-lite", "gemini-flash-latest"]
 EMBED_MODEL = "gemini-embedding-001"
 EMBED_DIM = 768
 TOP_K = 3
